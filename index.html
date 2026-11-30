@@ -59,17 +59,6 @@
     padding: 2vw 6vw;
   }
 
-  .logo-badge{
-    position: fixed;
-    top: 22px;
-    right: 4vw;
-    width: 100px;
-    max-width: 22vw;
-    z-index: 200;
-    pointer-events: none;
-  }
-  .logo-badge img{ width: 50%%; height: auto; border-radius: 12px; }
-
   /* ---------- Nav ---------- */
   header{
     position: sticky;
@@ -84,6 +73,7 @@
     justify-content: space-between;
     padding: 20px 0;
   }
+  .nav-logo{ width: 72px; height: 56px; object-fit: contain; }
   .nav-mark{
     font-family:'Fredoka', sans-serif;
     font-weight:700;
@@ -714,7 +704,6 @@
 
   /* ---------- Responsive ---------- */
   @media (max-width: 720px){
-    .logo-badge{ position: absolute; top: 16px; right: 5vw; width: 34vw; }
     header{ position: relative; }
     .nav-links{ display:none; }
     .hero{ grid-template-columns: 1fr; }
@@ -731,7 +720,7 @@
     .vp-box{ padding: 18px; }
     .vp-head h3{ font-size: 1.4rem; }
     .hero{ padding-top: 34vw; }
-    .wrap{ padding: 2vw 7vw; }
+    .wrap{ padding: 4vw 7vw; }
   }
 
   :focus-visible{ outline: 3px solid var(--ink); outline-offset: 3px; }
@@ -740,21 +729,10 @@
 </head>
 <body>
 
-  <div class="logo-badge">
-    <img src="Images/House of lerepa.webp" alt="House of Lerepa logo">
-  </div>
-
   <header>
     <nav class="wrap">
-      <div class="nav-left">
-        <div class="nav-mark">House of Lerepa</div>
-        <button class="cart-pill" id="cartBtn" type="button" aria-label="View cart">Cart <b id="cartCount">0</b></button>
-      </div>
-      <div class="nav-links">
-        <a href="#collections">Shop</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </div>
+      <img class="nav-logo" src="Images/House of lerepa.webp" alt="House of Lerepa logo">
+      <button class="cart-pill" id="cartBtn" type="button" aria-label="View cart">Cart <b id="cartCount">0</b></button>
     </nav>
   </header>
 
